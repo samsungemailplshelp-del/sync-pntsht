@@ -1,0 +1,55 @@
+body {
+  background: black;
+  color: white;
+  font-size: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+#word {
+  opacity: 0;
+}
+
+#word.show {
+  opacity: 1;
+}
+
+#controls {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  background: rgba(0,0,0,0.7);
+  padding: 10px;
+  border: 2px solid white;
+}
+
+#playBtn {
+  font-size: 1.5rem;
+  background: black;
+  color: white;
+  border: 2px solid white;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+#volume {
+  width: 120px;
+}
+
+#seek {
+  width: 180px;
+}
+
+#time {
+  text-align: center;
+  font-family: monospace;
+}
