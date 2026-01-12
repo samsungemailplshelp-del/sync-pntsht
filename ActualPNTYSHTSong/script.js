@@ -87,7 +87,7 @@ const lyrics = [
   { start: 115.5, end: 116.9, text: "ME SUFFER AGAIN" },
   { start: 117.0, end: 119.0, text: "BECAUSE ME WANT TO FUCK AND WANT TO FUCK AND TOUCH THE CHILDREN" },
   { start: 119.1, end: 121.5, text: "THEY WANT ME DEAD BECAUSE I BE THE MONSTER" },
-  { start: 121.6, end: 124.2, text: "THERE SEE I WANT THEIR BABY, they think im john wayne gracy" },
+  { start: 121.6, end: 124.2, text: "THERE SEE I WANT THEIR BABY, they think im john wayne gacy" },
   { start: 124.3, end: 125.5, text: "SAY RIGHT, ME SUFFER AGAIN" },
   { start: 125.6, end: 128.1, text: "BECAUSE ME WANT TO FUCK AND WANT TO FUCK AND TOUCH THE CHILDREN" },
   { start: 128.2, end: 130.5, text: "ME FUCKED FOR LIFE, ME GROW OLD AND THEN" },
